@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d24">
+  <meta name="description" content="山嶼漫遊：以像素冒險地圖探索台灣山岳、森林、自然與登山資訊。">
+  <title>山嶼漫遊｜探索每一道山稜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="passport-wall.css">
+  <script defer src="app.js"></script>
+  <script defer src="passport-storage.js"></script>
+  <script defer src="passport-wall.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="山嶼漫遊首頁">
+      <span class="brand-mark" aria-hidden="true">山</span>
+      <span><b>山嶼漫遊</b><small>ISLAND TRAIL QUEST</small></span>
+    </a>
+    <button class="menu-toggle pixel-button" aria-expanded="false" aria-controls="main-nav">選單 <span>☰</span></button>
+    <nav id="main-nav" class="main-nav" aria-label="主選單">
+      <a href="#home" data-nav="home">首頁</a>
+      <a href="#elevation" data-nav="elevation">海拔探索</a>
+      <a href="#peaks" data-nav="peaks">台灣百岳</a>
+      <a href="#forests" data-nav="forests">森林遊樂區</a>
+      <a href="#conservation" data-nav="conservation">自然保護區</a>
+      <a href="#trails" data-nav="trails">山徑探索</a>
+      <a href="#permits" data-nav="permits">登山申請</a>
+      <a href="#safety" data-nav="safety">登山安全</a>
+      <a href="#passport" data-nav="passport">登山護照</a>
+      <a href="#image-credits" data-nav="image-credits">圖片授權</a>
+      <a href="#data-sources" data-nav="data-sources">資料來源</a>
+    </nav>
+  </header>
+  <div id="data-status" class="data-status" role="status" aria-live="polite" hidden></div>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">山嶼漫遊 <span>／</span> 島嶼山徑探索誌</a>
+    <p>本網站為登山資訊導引與探索作品，非主管機關。出發前請以官方公告、申請入口及現地資訊為準。</p>
+    <div class="footer-links">
+      <a href="https://hike.taiwan.gov.tw/" target="_blank" rel="noopener">臺灣登山申請一站式服務網 ↗</a>
+      <a href="https://recreation.forest.gov.tw/" target="_blank" rel="noopener">林業及自然保育署森林育樂場域 ↗</a>
+      <a href="#image-credits">圖片來源與素材授權</a>
+      <a href="#data-sources">政府資料來源與更新紀錄</a>
+    </div>
+  </footer>
+  <dialog id="detail-dialog" class="pixel-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close pixel-button" type="button" aria-label="關閉視窗">✕</button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
