@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 562" shape-rendering="crispEdges">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#83bdcc"/><stop offset=".68" stop-color="#d9e7ce"/><stop offset="1" stop-color="#9db77c"/></linearGradient></defs>
+  <rect width="1000" height="562" fill="url(#sky)"/>
+  <rect x="770" y="58" width="48" height="48" fill="#f3c35f"/>
+  <g fill="#eff3df"><rect x="116" y="93" width="108" height="13"/><rect x="145" y="78" width="55" height="16"/><rect x="642" y="135" width="92" height="12"/><rect x="668" y="119" width="44" height="17"/></g>
+  <path fill="#779b87" d="M0 318 100 252 183 275 282 190 356 247 452 157 530 228 635 143 712 239 800 176 884 260 1000 198V562H0Z"/>
+  <path fill="#547d69" d="M0 356 126 297 226 333 334 262 431 318 532 254 645 317 747 251 847 310 938 265 1000 293V562H0Z"/>
+  <path fill="#76985e" d="M0 376 166 335 283 357 388 316 516 354 627 317 755 352 884 310 1000 345V562H0Z"/>
+  <path fill="#4a7659" d="M0 454 152 404 276 427 394 381 505 420 640 365 768 418 884 376 1000 408V562H0Z"/>
+  <path fill="#67b6bd" d="M537 359 597 338 661 346 704 371 697 398 648 409 581 397 544 378Z"/>
+  <path fill="#3c909f" d="M553 368 599 352 650 356 686 373 675 386 628 395 583 387Z"/>
+  <path fill="#d9e7c7" d="M522 355 582 337 636 341 671 353 630 346 580 350 545 367Z"/>
+  <g fill="#315c46"><path d="M71 416h12v-40h-8v-15h20v15h-8v40h12v14H71z"/><path d="M883 391h12v-46h-8v-15h20v15h-8v46h12v14h-28z"/><path d="M935 430h10v-34h-6v-12h16v12h-6v34h10v12h-24z"/></g>
+  <g fill="#a9c889"><rect x="82" y="414" width="14" height="5"/><rect x="892" y="388" width="14" height="5"/><rect x="948" y="426" width="12" height="5"/></g>
+  <path fill="#b68b5c" d="M0 540 88 524 158 500 227 493 284 472 341 458 401 433 468 426 532 407 580 398 594 414 542 426 487 444 421 451 366 474 304 492 244 511 179 520 112 542 0 559Z"/>
+  <g fill="#7e6246"><rect x="270" y="490" width="30" height="14"/><rect x="365" y="463" width="24" height="13"/><rect x="458" y="435" width="28" height="13"/></g>
+  <g fill="#304e45"><path d="M779 317h58v44h-58z"/><path d="M769 317 808 286 847 317z"/></g><rect x="801" y="337" width="14" height="24" fill="#d5bc83"/>
+  <g fill="#385a4b"><path d="m401 182 8-7 8 7-8-3z"/><path d="m431 164 8-7 8 7-8-3z"/><path d="m462 192 8-7 8 7-8-3z"/></g>
+</svg>
