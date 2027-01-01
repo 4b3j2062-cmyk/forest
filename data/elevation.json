@@ -1,0 +1,58 @@
+[
+  {
+    "fromM": 0,
+    "toM": 500,
+    "title": "海平面／海岸",
+    "vegetation": "海岸、平原、稻田與溪流",
+    "zone": "lowland"
+  },
+  {
+    "fromM": 500,
+    "toM": 1000,
+    "title": "丘陵／低海拔",
+    "vegetation": "丘陵與低海拔森林",
+    "zone": "lowland"
+  },
+  {
+    "fromM": 1000,
+    "toM": 1500,
+    "title": "中低海拔山區",
+    "vegetation": "闊葉林與溪谷",
+    "zone": "broadleaf"
+  },
+  {
+    "fromM": 1500,
+    "toM": 2000,
+    "title": "中海拔森林",
+    "vegetation": "闊葉林、竹林與雲霧",
+    "zone": "broadleaf"
+  },
+  {
+    "fromM": 2000,
+    "toM": 2500,
+    "title": "中高海拔山區",
+    "vegetation": "山地森林與霧林",
+    "zone": "conifer"
+  },
+  {
+    "fromM": 2500,
+    "toM": 3000,
+    "title": "高山森林",
+    "vegetation": "針葉林與森林上界",
+    "zone": "conifer"
+  },
+  {
+    "fromM": 3000,
+    "toM": 3500,
+    "title": "高山草原",
+    "vegetation": "草坡、高山植物與裸露地",
+    "zone": "alpine"
+  },
+  {
+    "fromM": 3500,
+    "toM": 3952.4,
+    "title": "高山稜線",
+    "vegetation": "裸岩、碎石坡與高山植物",
+    "zone": "ridge"
+  }
+]

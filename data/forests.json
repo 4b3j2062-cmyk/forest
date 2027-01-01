@@ -1,0 +1,573 @@
+[
+    {
+        "id":  "forest-1",
+        "name":  "滿月圓國家森林遊樂區",
+        "county":  "新北市",
+        "feature":  "瀑布、溪谷與低海拔闊葉林",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-1.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-1.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-1.svg",
+                      "sourceId":  "forest-illustration-forest-1"
+                  }
+    },
+    {
+        "id":  "forest-2",
+        "name":  "內洞國家森林遊樂區",
+        "county":  "新北市",
+        "feature":  "瀑布與森林步道",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200002",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-2.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-2.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-2.svg",
+                      "sourceId":  "forest-illustration-forest-2"
+                  }
+    },
+    {
+        "id":  "forest-3",
+        "name":  "太平山國家森林遊樂區",
+        "county":  "宜蘭縣",
+        "feature":  "檜木林、蹦蹦車與山毛櫸步道",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0100001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-3.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-3.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-3.svg",
+                      "sourceId":  "forest-illustration-forest-3"
+                  }
+    },
+    {
+        "id":  "forest-4",
+        "name":  "拉拉山國家森林遊樂區",
+        "county":  "桃園市",
+        "feature":  "森林與巨木群；遊憩資訊請查官方場域公告",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200005",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-4.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-4.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-4.svg",
+                      "sourceId":  "forest-illustration-forest-4"
+                  }
+    },
+    {
+        "id":  "forest-5",
+        "name":  "東眼山國家森林遊樂區",
+        "county":  "桃園市",
+        "feature":  "森林步道與自然教育",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-5.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-5.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-5.svg",
+                      "sourceId":  "forest-illustration-forest-5"
+                  }
+    },
+    {
+        "id":  "forest-6",
+        "name":  "觀霧國家森林遊樂區",
+        "county":  "新竹縣、苗栗縣",
+        "feature":  "雲霧森林與檜木巨木群",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200004",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-6.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-6.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-6.svg",
+                      "sourceId":  "forest-illustration-forest-6"
+                  }
+    },
+    {
+        "id":  "forest-7",
+        "name":  "武陵國家森林遊樂區",
+        "county":  "臺中市",
+        "feature":  "高山景觀與森林遊憩場域",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-7.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-7.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-7.svg",
+                      "sourceId":  "forest-illustration-forest-7"
+                  }
+    },
+    {
+        "id":  "forest-8",
+        "name":  "八仙山國家森林遊樂區",
+        "county":  "臺中市",
+        "feature":  "溪谷、森林浴與林業歷史",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300002",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-8.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-8.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-8.svg",
+                      "sourceId":  "forest-illustration-forest-8"
+                  }
+    },
+    {
+        "id":  "forest-9",
+        "name":  "大雪山國家森林遊樂區",
+        "county":  "臺中市",
+        "feature":  "高山森林與觀鳥環境",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300003",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-9.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-9.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-9.svg",
+                      "sourceId":  "forest-illustration-forest-9"
+                  }
+    },
+    {
+        "id":  "forest-10",
+        "name":  "合歡山國家森林遊樂區",
+        "county":  "南投縣、花蓮縣",
+        "feature":  "高山草原與山岳景觀",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300004",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-10.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-10.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-10.svg",
+                      "sourceId":  "forest-illustration-forest-10"
+                  }
+    },
+    {
+        "id":  "forest-11",
+        "name":  "奧萬大國家森林遊樂區",
+        "county":  "南投縣",
+        "feature":  "楓林、吊橋與溪谷生態",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0400001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-11.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-11.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-11.svg",
+                      "sourceId":  "forest-illustration-forest-11"
+                  }
+    },
+    {
+        "id":  "forest-12",
+        "name":  "阿里山國家森林遊樂區",
+        "county":  "嘉義縣",
+        "feature":  "高山森林、雲海與林業鐵道",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0500001",
+        "elevationRangeM":  null,
+        "referenceElevationM":  2216,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  "2026-12-21",
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-12.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  "蓧蕨、相馬氏石杉、阿里山十大功勞、臺灣一葉蘭",
+        "animals":  "臺灣獼猴、帝雉、藪鳥、阿里山鴝、阿里山山椒魚",
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  "可由嘉義火車站搭乘阿里山林業鐵路，或自行開車沿台18線前往；班次及道路狀況請出發前查官方公告",
+        "illustrationPath":  "assets/forests/forest-12.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-12.svg",
+                      "sourceId":  "forest-illustration-forest-12"
+                  }
+    },
+    {
+        "id":  "forest-13",
+        "name":  "藤枝國家森林遊樂區",
+        "county":  "高雄市",
+        "feature":  "中海拔森林與山區景觀",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0600001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-13.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-13.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-13.svg",
+                      "sourceId":  "forest-illustration-forest-13"
+                  }
+    },
+    {
+        "id":  "forest-14",
+        "name":  "雙流國家森林遊樂區",
+        "county":  "屏東縣",
+        "feature":  "瀑布步道與森林生態",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0600003",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-14.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-14.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-14.svg",
+                      "sourceId":  "forest-illustration-forest-14"
+                  }
+    },
+    {
+        "id":  "forest-15",
+        "name":  "墾丁國家森林遊樂區",
+        "county":  "屏東縣",
+        "feature":  "珊瑚礁石灰岩與熱帶植物",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0600002",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-15.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-15.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-15.svg",
+                      "sourceId":  "forest-illustration-forest-15"
+                  }
+    },
+    {
+        "id":  "forest-16",
+        "name":  "池南國家森林遊樂區",
+        "county":  "花蓮縣",
+        "feature":  "林業文化與湖畔森林",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0800002",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-16.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-16.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-16.svg",
+                      "sourceId":  "forest-illustration-forest-16"
+                  }
+    },
+    {
+        "id":  "forest-17",
+        "name":  "富源國家森林遊樂區",
+        "county":  "花蓮縣",
+        "feature":  "溪谷、蝴蝶與森林步道",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0800001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-17.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-17.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-17.svg",
+                      "sourceId":  "forest-illustration-forest-17"
+                  }
+    },
+    {
+        "id":  "forest-18",
+        "name":  "知本國家森林遊樂區",
+        "county":  "臺東縣",
+        "feature":  "森林浴與自然步道",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0700001",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-18.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-18.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-18.svg",
+                      "sourceId":  "forest-illustration-forest-18"
+                  }
+    },
+    {
+        "id":  "forest-19",
+        "name":  "向陽國家森林遊樂區",
+        "county":  "臺東縣",
+        "feature":  "南橫高山景觀與森林步道",
+        "status":  "園區設施、開放與票價請查官方公告",
+        "official":  "https://recreation.forest.gov.tw/Forest/RA?typ_id=0700002",
+        "elevationRangeM":  null,
+        "area":  null,
+        "trails":  [
+
+                   ],
+        "lastChecked":  null,
+        "directoryChecked":  "2026-12-28",
+        "sceneUrl":  "assets/forests/forest-19.svg",
+        "photo":  null,
+        "admission":  null,
+        "species":  null,
+        "animals":  null,
+        "openingHours":  null,
+        "announcementUrl":  null,
+        "administrativeArea":  null,
+        "transport":  null,
+        "illustrationPath":  "assets/forests/forest-19.svg",
+        "image":  {
+                      "type":  "original-pixel-art",
+                      "localPath":  "assets/forests/forest-19.svg",
+                      "sourceId":  "forest-illustration-forest-19"
+                  }
+    }
+]

@@ -1,0 +1,311 @@
+[
+    {
+        "id":  "yushan",
+        "title":  "玉山主峰線",
+        "peak":  "玉山",
+        "authority":  "玉山國家公園",
+        "nodes":  [
+                      {
+                          "name":  "塔塔加鞍部",
+                          "elevationM":  null,
+                          "cumulativeKm":  0,
+                          "segmentKm":  null,
+                          "note":  "登山口；路況與交通依官方公告確認。",
+                          "facility":  "登山口；設施依現場公告確認",
+                          "emoji":  "🚩",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "孟祿亭",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "沿途休息點；高程與里程待官方路線圖資核對。",
+                          "facility":  "休息點資訊待官方核對",
+                          "emoji":  "🌲",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "排雲山莊",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "住宿與床位申請依玉山國家公園公告辦理。",
+                          "facility":  "山屋；住宿規定依官方公告",
+                          "emoji":  "🏠",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "玉山主峰",
+                          "elevationM":  3952.4,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "百岳名錄列示海拔 3,952.4 公尺；路線里程待官方圖資核對。",
+                          "facility":  "山頂",
+                          "emoji":  "⛰️",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      }
+                  ],
+        "totalKm":  null,
+        "duration":  null,
+        "difficulty":  null,
+        "source":  "https://hike.taiwan.gov.tw/web_map2.aspx",
+        "sourceChecked":  "2026-12-15",
+        "descentM":  null,
+        "lodging":  [
+
+                    ],
+        "trailhead":  null,
+        "application":  null,
+        "ascentM":  null
+    },
+    {
+        "id":  "snow",
+        "title":  "雪山主峰線",
+        "peak":  "雪山",
+        "authority":  "雪霸國家公園",
+        "nodes":  [
+                      {
+                          "name":  "武陵登山口",
+                          "elevationM":  null,
+                          "cumulativeKm":  0,
+                          "segmentKm":  null,
+                          "note":  "行前確認步道及園區公告。",
+                          "facility":  "登山口",
+                          "emoji":  "🚩",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "七卡山莊",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "山屋申請與使用規則請查官方資訊。",
+                          "facility":  "山屋；申請方式依官方公告",
+                          "emoji":  "🏠",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "雪山東峰",
+                          "elevationM":  3199,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "百岳名錄列示海拔 3,199 公尺；節點里程待官方圖資核對。",
+                          "facility":  "山頂",
+                          "emoji":  "🌤️",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "雪山主峰",
+                          "elevationM":  3884.6,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "百岳名錄列示海拔 3,884.6 公尺；路線里程待官方圖資核對。",
+                          "facility":  "山頂",
+                          "emoji":  "⛰️",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      }
+                  ],
+        "totalKm":  null,
+        "duration":  null,
+        "difficulty":  null,
+        "source":  "https://hike.taiwan.gov.tw/web_map2.aspx",
+        "sourceChecked":  "2026-12-15",
+        "descentM":  null,
+        "lodging":  [
+
+                    ],
+        "trailhead":  null,
+        "application":  null,
+        "ascentM":  null
+    },
+    {
+        "id":  "jiaming",
+        "title":  "嘉明湖國家步道",
+        "peak":  "三叉山",
+        "authority":  "林業及自然保育署臺東分署",
+        "nodes":  [
+                      {
+                          "name":  "向陽登山口",
+                          "elevationM":  null,
+                          "cumulativeKm":  0,
+                          "segmentKm":  null,
+                          "note":  "確認入園、山屋或營地申請與道路狀況。",
+                          "facility":  "登山口",
+                          "emoji":  "🚩",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "向陽山屋",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "住宿申請與抽籤資訊依官方公告。",
+                          "facility":  "山屋；申請方式依官方公告",
+                          "emoji":  "🏠",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "向陽大崩壁",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "留意落石、強風與能見度；地形資訊依管理機關公告。",
+                          "facility":  "休息點資料待官方核對",
+                          "emoji":  "🪨",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "嘉明湖",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "勿偏離步道，遵守自然環境保護規範。",
+                          "facility":  "高山湖泊；設施資料待補",
+                          "emoji":  "💧",
+                          "photoSourceId":  "jiaming-lake",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "已確認 CC BY-SA 2.0 授權；本地素材，取得日期未記錄"
+                      }
+                  ],
+        "totalKm":  null,
+        "duration":  null,
+        "difficulty":  null,
+        "source":  "https://hike.taiwan.gov.tw/web_map2.aspx",
+        "sourceChecked":  "2026-12-15",
+        "descentM":  null,
+        "lodging":  [
+
+                    ],
+        "trailhead":  null,
+        "application":  null,
+        "ascentM":  null
+    },
+    {
+        "id":  "hehuan-main",
+        "title":  "合歡山主峰步道",
+        "peak":  "合歡山",
+        "authority":  "太魯閣國家公園",
+        "nodes":  [
+                      {
+                          "name":  "合歡山主峰登山口",
+                          "elevationM":  null,
+                          "cumulativeKm":  0,
+                          "segmentKm":  null,
+                          "note":  "出發前查詢道路、步道與天候公告。",
+                          "facility":  "登山口",
+                          "emoji":  "🚩",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "合歡山主峰",
+                          "elevationM":  3416.6,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "海拔取自百岳名錄，尚待官方測繪資料覆核；路線里程待官方圖資核對。",
+                          "facility":  "山頂",
+                          "emoji":  "🌿",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      }
+                  ],
+        "totalKm":  null,
+        "duration":  null,
+        "difficulty":  null,
+        "source":  "https://hike.taiwan.gov.tw/web_map2.aspx",
+        "sourceChecked":  "2026-12-15",
+        "descentM":  null,
+        "lodging":  [
+
+                    ],
+        "trailhead":  null,
+        "application":  null,
+        "ascentM":  null
+    },
+    {
+        "id":  "shimen",
+        "title":  "石門山步道",
+        "peak":  "石門山",
+        "authority":  "太魯閣國家公園",
+        "nodes":  [
+                      {
+                          "name":  "石門山登山口",
+                          "elevationM":  null,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "登山口海拔與路線資訊待官方圖資核對。",
+                          "facility":  "登山口／路線轉移",
+                          "emoji":  "🪨",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      },
+                      {
+                          "name":  "石門山",
+                          "elevationM":  3235.9,
+                          "cumulativeKm":  null,
+                          "segmentKm":  null,
+                          "note":  "海拔取自百岳名錄，尚待官方測繪資料覆核；路線里程待官方圖資核對。",
+                          "facility":  "山頂",
+                          "emoji":  "⛰️",
+                          "walkTime":  null,
+                          "terrain":  null,
+                          "photo":  null,
+                          "photoStatus":  "待取得合法授權圖片"
+                      }
+                  ],
+        "totalKm":  null,
+        "duration":  null,
+        "difficulty":  null,
+        "source":  "https://hike.taiwan.gov.tw/web_map2.aspx",
+        "sourceChecked":  "2026-12-15",
+        "descentM":  null,
+        "lodging":  [
+
+                    ],
+        "trailhead":  null,
+        "application":  null,
+        "ascentM":  null
+    }
+]
